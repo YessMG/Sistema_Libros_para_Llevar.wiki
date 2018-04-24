@@ -18,14 +18,14 @@ En el archivo "Readme" de este repositorio se encuentran habilitadas, todas las 
 ### ¿Comó agrego una libreria en la IDE?
 Cargamos NetBeans, una vez cargado nos dirigimos al menú Tools y luego a la opción Librerías, das click en el botón inferior izquierdo “New Library…” (Nueva libreria) y agregas el archivo que descargaste prebiamente que contiene la libreria. 
 
-### ¿Comó agrego el MySQL conector?
+### ¿Comó agrego el MySQL connector?
 Descargar el MySQL Java Conector, descomprimirlo y ubicarlo en una carpeta de fácil acceso.En el menu de la derecha de Netbeans buscas en el arbol de proyectos, seleccionas el proyecto actual y  la carpeta de librerías, le das click y buscamos el conector de MySQL Java Conector en donde lo guardaste anteriormente y  seleccionas el archivo y presionas OK.
 
 ### ¿Por qué instalar el JDK con Netbeans y no separados?
-Es de mayor utilidad descargarlos juntos, ya que al momento de configurarlos, puede que si no tienes experiencias olvides abilitar algunas Librerias propias de JAVA, y por lo tanto tendras que instalarlas  manualmente. arriesgándote a que no esten bien configuradas. 
+Es de mayor utilidad descargarlos juntos, ya que al momento de configurarlos, puede que si no tienes experiencias olvides habilitar algunas Librerias propias de JAVA, y por lo tanto tendras que instalarlas  manualmente. arriesgándote a que no esten bien configuradas. 
 
 ### ¿El Software tienen costo?
 No el software es libre, por lo tanto no tiene ningun costos su descarga y  uso. 
 
-### ¿Se puede modificar el codígo?
+### ¿Se puede modificar el código?
 Claro, el codigo puede nmodificarse, siempre y cuando cuentes con todos los elementos previos para ejecutarlo de manera local. 
