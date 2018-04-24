@@ -1,6 +1,6 @@
 # Preguntas frecuentes
 
-###  ¿Para que sirve el Sistema?
+###  ¿Para qué sirve el Sistema?
 Es un sistema para la administración del inventario( espesificamente libros), en una pequeña empresa llamada "Libros para Llevar"
 
 ###  ¿Cómo puedo acceder al Sistema?
@@ -12,13 +12,13 @@ Todas aquellas personas que lo tengan instalado en su ordenador (con los requeri
 ### ¿Qué son las librerias?
 Las librerias son complementos necesarios para poder ejecutar el programa correctamente y asegurar su correcto  funcionamiento, ademas de que son fundamentales para poder interactuar con el codigo.
 
-### ¿Cómo descargo  una libreria?
+### ¿Comó descargo  una libreria?
 En el archivo "Readme" de este repositorio se encuentran habilitadas, todas las ligas para descargar las librerias necesarias junto con el respectivo Software para el funcionamiento del Sistema
 
 ### ¿Comó agrego una libreria en la IDE?
 Cargamos NetBeans, una vez cargado nos dirigimos al menú Tools y luego a la opción Librerías, das click en el botón inferior izquierdo “New Library…” (Nueva libreria) y agregas el archivo que descargaste prebiamente que contiene la libreria. 
 
-### ¿Como agrego el MySQL conector?
+### ¿Comó agrego el MySQL conector?
 Descargar el MySQL Java Conector, descomprimirlo y ubicarlo en una carpeta de fácil acceso.En el menu de la derecha de Netbeans buscas en el arbol de proyectos, seleccionas el proyecto actual y  la carpeta de librerías, le das click y buscamos el conector de MySQL Java Conector en donde lo guardaste anteriormente y  seleccionas el archivo y presionas OK.
 
 ### ¿Por qué instalar el JDK con Netbeans y no separados?
